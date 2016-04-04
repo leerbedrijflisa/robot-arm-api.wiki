@@ -8,14 +8,14 @@ Field             | Description									| ???		| Allowed values
 
 ### Example
 
->request
+>Request
 ```
   {
     "slug": "Exercise2",
     "contents": "contents"
   }
 ```
->result
+>Result
 ```
 {
   "slug": "Exercise2",
