@@ -1,5 +1,5 @@
 ```
-GET /levels
+GET /levels/Exercise2
 ```
 
 Field 		  | Description
@@ -17,10 +17,5 @@ Field 		  | Description
     "slug": "Exercise2",
     "contents": "...",
     "url": "http://www.robotarm.com/repository/Exercise2"
-  },
-  {
-    "slug": "Exercise3",
-    "contents": "...",
-    "url": "http://www.robotarm.com/repository/Exercise3"
   }
 ```
