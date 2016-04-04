@@ -9,6 +9,7 @@ Field             | Description									| ???		| Allowed values
 ### Example
 
 >Request
+
 ```
   {
     "slug": "Exercise2",
@@ -16,6 +17,7 @@ Field             | Description									| ???		| Allowed values
   }
 ```
 >Result
+
 ```
 {
   "slug": "Exercise2",
