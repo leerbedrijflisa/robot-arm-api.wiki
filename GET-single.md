@@ -19,3 +19,17 @@ Field 		  | Description
     "url": "http://www.robotarm.com/repository/Exercise2"
   }
 ```
+
+### For the robot arm
+
+```
+GET repository/Exercise2
+```
+
+>Result
+
+```
+  {
+    "url": "http://www.robotarm.com/repository/Exercise2"
+  }
+```
