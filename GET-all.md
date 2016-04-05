@@ -2,12 +2,15 @@
 GET /levels
 ```
 
+### Request
+
 Field 		  | Description
 ------------------|--------------------------------
 `slug`     | The title of the level.
 `Contents` | The contents of the level.
 `Url`      | The url for the level.
 
+### Responce
 ### Example
 
 >Result
