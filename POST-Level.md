@@ -9,7 +9,7 @@ Field             | Description									| ???		| Allowed values
 `Slug`            | The title of the level                                                      |Required       |String
 `Contents`        | The contents of the level                                                                         |Required       |String
 
->Request
+>Example
 
 ```
   {
