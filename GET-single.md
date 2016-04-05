@@ -2,6 +2,7 @@
 GET /levels/Exercise2
 ```
 
+### Request
 Field 		  | Description
 ------------------|--------------------------------
 `slug`     | The title of the level.
@@ -9,7 +10,7 @@ Field 		  | Description
 `Url`      | The url for the level.
 
 ### Example
-
+### Response
 >Result
 
 ```
