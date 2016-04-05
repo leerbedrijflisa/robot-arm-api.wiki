@@ -10,7 +10,7 @@ Field 		  | Description
 `Contents` | The contents of the level.
 `Url`      | The url for the level.
 
-### Responce
+### Response
 ### Example
 
 >Result
