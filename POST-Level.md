@@ -6,7 +6,7 @@ POST /levels/
 
 Field             | Description									| ???		| Allowed values
 ------------------|-----------------------------------------------------------------------------|---------------|-------------------------------------------------------------------
-`Slug`            | The title of the level                                                      |Required       |String
+`Slug`            | The title of the level                                                      |Required       |Letters and numbers only.
 `Contents`        | The contents of the level                                                                         |Required       |String
 
 >Example
@@ -22,7 +22,7 @@ Field             | Description									| ???		| Allowed values
 
 Field             | Description									| ???		| Allowed values
 ------------------|-----------------------------------------------------------------------------|---------------|-------------------------------------------------------------------
-`Url`            | The url of the level                                                      |Required       |String
+`Url`            | The url of the level                                                      |Auto       |Slug
 
 > Example
 
