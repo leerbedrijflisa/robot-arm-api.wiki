@@ -9,14 +9,6 @@ Field             | Description									| ???		| Allowed values
 `Slug`            | The title of the level                                                      |Required       |String
 `Contents`        | The contents of the level                                                                         |Required       |String
 
-### Response
-
-Field             | Description									| ???		| Allowed values
-------------------|-----------------------------------------------------------------------------|---------------|-------------------------------------------------------------------
-`Url`            | The url of the level                                                      |Required       |String
-
-### Example
-
 >Request
 
 ```
@@ -25,6 +17,15 @@ Field             | Description									| ???		| Allowed values
     "contents": "contents"
   }
 ```
+
+### Response
+
+Field             | Description									| ???		| Allowed values
+------------------|-----------------------------------------------------------------------------|---------------|-------------------------------------------------------------------
+`Url`            | The url of the level                                                      |Required       |String
+
+### Example
+
 >Result
 
 ```
