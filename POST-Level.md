@@ -26,8 +26,6 @@ Field             | Description									| ???		| Allowed values
 
 ### Example
 
->Result
-
 ```
 {
   "slug": "Exercise2",
