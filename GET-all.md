@@ -19,11 +19,11 @@ Field 		  | Description
   {
     "slug": "Exercise2",
     "contents": "...",
-    "url": "http://www.robotarm.com/repository/Exercise2"
+    "url": "localhost:31415/repository/Exercise2"
   },
   {
     "slug": "Exercise3",
     "contents": "...",
-    "url": "http://www.robotarm.com/repository/Exercise3"
+    "url": "localhost:31415/repository/Exercise3"
   }
 ```
