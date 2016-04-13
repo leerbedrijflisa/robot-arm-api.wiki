@@ -9,19 +9,19 @@ Field 		  | Description
 `Contents` | The contents of the level.
 `Url`      | The url for the level.
 
-### Example
+##### Example
 ### Response
 >Result
 
 ```
   {
     "slug": "Exercise2",
-    "contents": "...",
+    "contents": "testing...",
     "url": "http://www.robotarm.com/repository/Exercise2"
   }
 ```
 
-### For the robot arm
+#### For the robot arm
 
 ```
 GET repository/Exercise2
@@ -30,7 +30,5 @@ GET repository/Exercise2
 >Result
 
 ```
-  {
-    "url": "http://www.robotarm.com/repository/Exercise2"
-  }
+testing...
 ```
