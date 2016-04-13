@@ -4,7 +4,7 @@ POST /levels/
 
 ### Request
 
-Field             | Description									| ???		| Allowed values
+Field             | Description									| Required		| Allowed values
 ------------------|-----------------------------------------------------------------------------|---------------|-------------------------------------------------------------------
 `Slug`            | The title of the level                                                      |Required       |Letters and numbers only.
 `Contents`        | The contents of the level                                                                         |Required       |String
@@ -20,7 +20,7 @@ Field             | Description									| ???		| Allowed values
 
 ### Response
 
-Field             | Description									| ???		| Allowed values
+Field             | Description									| Required		| Allowed values
 ------------------|-----------------------------------------------------------------------------|---------------|-------------------------------------------------------------------
 `Url`            | The url of the level                                                      |Auto       |Slug
 
