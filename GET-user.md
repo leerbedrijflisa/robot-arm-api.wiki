@@ -16,11 +16,11 @@ Field 		  | Description
 
 ```
 {
-  "name": "Bart",
-  "lastName": "Schop",
-  "userName": "bartschop",
-  "email": "bartschop@hotmail.com",
-  "password": "blub"
+  "name": "Example",
+  "lastName": "Example",
+  "userName": "Exampletje",
+  "email": "Example@hotmail.com",
+  "password": "example"
 }
 ```
 
